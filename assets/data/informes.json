@@ -1,0 +1,38 @@
+{
+  "pacientesActivos": 12,
+  "sesionesHoy": 4,
+  "reportesPendientes": 2,
+  "progresoMensual": [5, 8, 10, 7, 12, 15, 18, 20, 17, 15, 18, 20],
+  "distribucionDiagnosticos": [
+    { "diagnostico": "Ansiedad", "cantidad": 8 },
+    { "diagnostico": "Depresión", "cantidad": 5 },
+    { "diagnostico": "Estrés", "cantidad": 6 },
+    { "diagnostico": "Trastorno del sueño", "cantidad": 3 },
+    { "diagnostico": "Otros", "cantidad": 2 }
+  ],
+  "sesionesPorDia": {
+    "lunes": 8,
+    "martes": 12,
+    "miércoles": 10,
+    "jueves": 14,
+    "viernes": 9,
+    "sábado": 3,
+    "domingo": 0
+  },
+  "metas": {
+    "pacientesMensuales": 50,
+    "pacientesActuales": 42,
+    "ingresosMensuales": 10000000,
+    "ingresosActuales": 7800000
+  },
+  "pacientesNuevosUltimoMes": 7,
+  "tasaRetencion": 0.85,
+  "ingresosMensuales": [
+    { "mes": "Ene", "ingresos": 7500000 },
+    { "mes": "Feb", "ingresos": 8200000 },
+    { "mes": "Mar", "ingresos": 7800000 },
+    { "mes": "Abr", "ingresos": 9000000 },
+    { "mes": "May", "ingresos": 8500000 },
+    { "mes": "Jun", "ingresos": 9200000 }
+  ]
+}

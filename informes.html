@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindSoftPsi - Informes</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material-Icons" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="light-theme">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>MindSoft<span>Psi</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <span class="material-icons">dashboard</span>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="pacientes.html">
+                            <span class="material-icons">people</span>
+                            <span>Pacientes</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="informes.html">
+                            <span class="material-icons">assessment</span>
+                            <span>Informes</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="configuracion.html">
+                            <span class="material-icons">settings</span>
+                            <span>Configuración</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="header-title">
+                    <h2>Informes y Estadísticas</h2>
+                    <p>Resumen de actividades y métricas</p>
+                </div>
+                <div class="user-menu">
+                    <span class="material-icons">notifications</span>
+                    <div class="user-avatar">
+                        <span class="material-icons">account_circle</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Stats Cards -->
+            <div class="dashboard-cards">
+                <div class="card">
+                    <div class="card-icon" style="background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);">
+                        <span class="material-icons">people</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 id="stats-pacientes-activos">0</h3>
+                        <p>Pacientes Activos</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                        <span class="material-icons">event_available</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 id="stats-sesiones-hoy">0</h3>
+                        <p>Sesiones Hoy</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon" style="background: linear-gradient(135deg, #f46b45 0%, #eea849 100%);">
+                        <span class="material-icons">assignment</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 id="stats-reportes-pendientes">0</h3>
+                        <p>Reportes Pendientes</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="card">
+                <h3>Progreso Mensual</h3>
+                <div class="chart-container">
+                    <canvas id="monthlyProgressChart"></canvas>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Distribución de Diagnósticos</h3>
+                <div class="chart-container">
+                    <canvas id="diagnosisChart"></canvas>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/informes.js"></script>
+</body>
+</html>

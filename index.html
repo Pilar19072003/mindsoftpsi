@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindSoftPsi - Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="light-theme">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>MindSoft<span>Psi</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li class="active">
+                        <a href="index.html">
+                            <span class="material-icons">dashboard</span>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="pacientes.html">
+                            <span class="material-icons">people</span>
+                            <span>Pacientes</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="informes.html">
+                            <span class="material-icons">assessment</span>
+                            <span>Informes</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="configuracion.html">
+                            <span class="material-icons">settings</span>
+                            <span>Configuración</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="header-title">
+                    <h2>Dashboard</h2>
+                    <p>Resumen de actividades</p>
+                </div>
+                <div class="user-menu">
+                    <span class="material-icons">notifications</span>
+                    <div class="user-avatar">
+                        <span class="material-icons">account_circle</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-cards">
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-icons">people</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 id="pacientes-activos">0</h3>
+                        <p>Pacientes activos</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-icons">event_available</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 id="sesiones-hoy">0</h3>
+                        <p>Sesiones hoy</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <span class="material-icons">assignment</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 id="reportes-pendientes">0</h3>
+                        <p>Reportes pendientes</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recent-activity">
+                <h3>Próximas citas</h3>
+                <div class="activity-list" id="proximas-citas">
+                    <!-- Las citas se cargarán dinámicamente -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>
